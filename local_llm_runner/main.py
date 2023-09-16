@@ -76,3 +76,8 @@ def load_json(path):
     import json
     with open(path) as f:
         return json.load(f)
+
+
+def get_version():
+    """get current version"""
+    return "0.16.0"
