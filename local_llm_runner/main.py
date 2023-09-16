@@ -69,3 +69,10 @@ def chunk_list(lst, size):
 def get_version():
     """get current version"""
     return "0.14.0"
+
+
+def load_json(path):
+    """load json file"""
+    import json
+    with open(path) as f:
+        return json.load(f)
