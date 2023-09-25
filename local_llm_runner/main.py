@@ -92,3 +92,10 @@ def chunk_list(lst, size):
 def get_version():
     """get current version"""
     return "0.18.0"
+
+
+def save_json(path, data):
+    """save data to json file"""
+    import json
+    with open(path, "w") as f:
+        json.dump(data, f, indent=2)
