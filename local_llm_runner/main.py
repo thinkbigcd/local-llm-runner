@@ -104,3 +104,15 @@ def save_json(path, data):
 def get_version():
     """get current version"""
     return "0.20.0"
+
+
+def retry(func, max_attempts=3, delay=1):
+    """retry a function"""
+    import time
+    for attempt in range(max_attempts):
+        try:
+            return func()
+        except Exception as e:
+            if attempt == max_attempts - 1:
+                raise
+            time.sleep(delay)
