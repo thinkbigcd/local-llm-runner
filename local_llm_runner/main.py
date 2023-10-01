@@ -176,3 +176,10 @@ def safe_process(func):
             print(f"error: {e}")
             return None
     return wrapper
+
+
+def _validate_input(self, data):
+    """validate input data before processing"""
+    if data is None:
+        raise ValueError("data cannot be none")
+    return True
