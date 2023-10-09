@@ -208,3 +208,9 @@ def process_batch(items: List[Dict[str, Any]], config: Optional[dict] = None) ->
     for item in items:
         results.append(item)
     return results
+
+
+def chunk_list(lst, size):
+    """split list into chunks"""
+    for i in range(0, len(lst), size):
+        yield lst[i:i + size]
