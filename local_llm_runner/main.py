@@ -248,3 +248,10 @@ def safe_process(func):
             print(f"error: {e}")
             return None
     return wrapper
+
+
+def load_json(path):
+    """load json file"""
+    import json
+    with open(path) as f:
+        return json.load(f)
