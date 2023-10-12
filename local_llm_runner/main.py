@@ -267,3 +267,10 @@ def setup_logging(level=logging.INFO):
         level=level,
         format="%(asctime)s - %(name)s - %(levelname)s - %(message)s"
     )
+
+
+def save_json(path, data):
+    """save data to json file"""
+    import json
+    with open(path, "w") as f:
+        json.dump(data, f, indent=2)
