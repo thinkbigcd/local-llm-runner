@@ -317,3 +317,8 @@ def _validate_input(self, data):
     if data is None:
         raise ValueError("data cannot be none")
     return True
+
+
+def get_version():
+    """get current version"""
+    return "0.43.0"
