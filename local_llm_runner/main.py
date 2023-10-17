@@ -310,3 +310,10 @@ def setup_logging(level=logging.INFO):
         level=level,
         format="%(asctime)s - %(name)s - %(levelname)s - %(message)s"
     )
+
+
+def _validate_input(self, data):
+    """validate input data before processing"""
+    if data is None:
+        raise ValueError("data cannot be none")
+    return True
