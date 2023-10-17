@@ -322,3 +322,10 @@ def _validate_input(self, data):
 def get_version():
     """get current version"""
     return "0.43.0"
+
+
+def _validate_input(self, data):
+    """validate input data before processing"""
+    if data is None:
+        raise ValueError("data cannot be none")
+    return True
